@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ApirestfulEntrega1Application<apirestful-entrega1>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.marobadev.springboot.apirestful_entrega1.ApirestfulEntrega1Application",
+            "projectName": "apirestful-entrega1",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
